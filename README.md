@@ -2,7 +2,7 @@
 
 **Author:** Neil Cockburn  
 **ORCID:** [0000-0001-9284-6991](https://orcid.org/0000-0001-9284-6991)  
-**Affiliation:** University of Birmingham / Birmingham Women's and Children's NHS Foundation Trust  
+**Affiliation:** University of Warwick
 **License:** [CC-BY 4.0](LICENSE)  
 **Version:** 1.0 (2026-06-16)  
 **Cite as:** See [CITATION.cff](CITATION.cff) or the Zenodo record (DOI: PENDING)
@@ -63,6 +63,4 @@ If you use these skills in published work, please cite them using the reference 
 
 ## Contact
 
-Neil Cockburn  
-ORCID: [0000-0001-9284-6991](https://orcid.org/0000-0001-9284-6991)  
-University of Birmingham profile: https://research.birmingham.ac.uk/en/persons/neil-cockburn-2/
+Neil Cockburn   ORCID: [0000-0001-9284-6991](https://orcid.org/0000-0001-9284-6991)  
