@@ -5,7 +5,7 @@
 **Affiliation:** University of Warwick
 **License:** [CC-BY 4.0](LICENSE)  
 **Version:** 1.0 (2026-06-16)  
-**Cite as:** See [CITATION.cff](CITATION.cff) or the Zenodo record (DOI: PENDING)
+**Cite as:** See [CITATION.cff](CITATION.cff) or the Zenodo record (DOI: 10.5281/zenodo.21140712)
 
 ---
 
