@@ -1,0 +1,6 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Packaged skill archives (built by CI, not tracked in source)
+*.skill

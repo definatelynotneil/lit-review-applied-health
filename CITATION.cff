@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these skills in your work, please cite them as below."
+type: software
+title: "Applied Research Literature Review Skills for Claude"
+authors:
+  - family-names: Cockburn
+    given-names: Neil
+    orcid: "https://orcid.org/0000-0001-9284-6991"
+    affiliation: "University of Birmingham / Birmingham Women's and Children's NHS Foundation Trust"
+version: "1.0"
+date-released: "2026-06-16"
+license: CC-BY-4.0
+repository-code: "https://zenodo.org/PENDING"
+doi: "PENDING"
+abstract: >
+  Two paired Claude skills for applied-research literature reviews.
+  literature-review-scoping guides the user through framing a research question,
+  defining inclusion criteria, and producing a controlled-vocabulary scoping spec.
+  literature-review-execution reads that spec and runs a multi-agent
+  Coordinator → Deep Search → Synthesis pipeline to execute the review.
+keywords:
+  - literature review
+  - systematic review
+  - public health
+  - applied research
+  - evidence synthesis
+  - Claude
+  - AI workflow

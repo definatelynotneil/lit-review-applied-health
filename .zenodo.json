@@ -1,0 +1,26 @@
+{
+  "title": "Applied Research Literature Review Skills for Claude",
+  "description": "Two paired Claude skills for conducting applied-research literature reviews. literature-review-scoping guides the user through framing a research question, defining inclusion criteria, and producing a controlled-vocabulary scoping spec. literature-review-execution reads that spec and runs a multi-agent Coordinator → Deep Search → Synthesis pipeline to execute the review.",
+  "creators": [
+    {
+      "name": "Cockburn, Neil",
+      "affiliation": "University of Birmingham / Birmingham Women's and Children's NHS Foundation Trust",
+      "orcid": "0000-0001-9284-6991"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "keywords": [
+    "literature review",
+    "systematic review",
+    "scoping review",
+    "public health",
+    "applied research",
+    "evidence synthesis",
+    "Claude",
+    "AI workflow",
+    "health inequalities"
+  ],
+  "language": "eng",
+  "access_right": "open"
+}
